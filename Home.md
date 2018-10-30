@@ -7,13 +7,13 @@
 
 ### Диаграмма классов
 ![](https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.2.png?raw=true)
-### [Текст диаграммы]
-https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.2.txt
+
+### [Текст диаграммы](https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.2.txt)
 
 ### [Диаграмма прецендентов]
 ![](https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.3.png?raw=true)
-### [Текст диаграммы]
-(https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.3.txt)
+
+### [Текст диаграммы](https://github.com/DanMus95/pis_labs.github.io/blob/master/Lab_1/1.3.txt)
 
 ## Лабораторная 2
 
